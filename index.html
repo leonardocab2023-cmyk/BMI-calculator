@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMI calculator</title>
+</head>
+<body>
+
+    <h2>We will calculate your BMI</h2>
+    <input type="number" id="height" placeholder="Enter your height in inches">
+    <input type="number" id="weight" placeholder="Enter your weight in lbs">
+    <button onclick="calculateBMI()">Calculate BMI</button>
+    <p>Your BMI is : <span id="BMI"></span></p>
+
+    <script>
+        function calculateBMI() {
+// Get value from input feilds
+            let height = parseFloat(document.getElementById('height').value);
+            let weight = parseFloat(document.getElementById('weight').value);
+
+// calculate BMI
+            let BMI = (703 * weight) / (height * height) ;
+
+            document.getElementById('BMI').textContent = BMI;
+}
+    </script>
+</body>
+</html>
